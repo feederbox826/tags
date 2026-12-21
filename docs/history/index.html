@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>fbox826 tags</title>
+    <link rel="stylesheet" href="../inventory/inventory.css">
+    <link rel="stylesheet" href="history.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@500&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header>
+      <a href="https://github.com/feederbox826/tags"><h2>fbox826 tags</h2></a>
+      A curated but personal collection of tag videos and images
+      <span> · <a href="../inventory/">inventory</a></span>
+      <div id="loading" class="hidden">⏳ loading...</div>
+      <p id="error" class="hidden"></p>
+    </header>
+    <span>
+      <h3>recent changes</h3>
+      <span id="days">
+        <button type="button" data-days="7">7d</button>
+        <button type="button" data-days="30" class="active">30d</button>
+        <button type="button" data-days="90">90d</button>
+        <button type="button" data-days="0">all</button>
+      </span>
+      showing: <span id="shown">0</span>
+    </span>
+    <div id="sparkline" role="img" aria-label="Files touched per day"></div>
+    <br>
+    <input type="text" id="search" placeholder="search">
+    <table>
+      <thead>
+        <tr>
+          <th>time</th>
+          <th>name</th>
+          <th>kind</th>
+          <th>path</th>
+        </tr>
+      </thead>
+      <tbody id="history-body"></tbody>
+    </table>
+    <script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.js"></script>
+    <script src="history.js"></script>
+  </body>
+</html>

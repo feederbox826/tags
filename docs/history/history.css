@@ -1,0 +1,63 @@
+#days button.active { outline: 1px solid lightblue; }
+
+#sparkline {
+  display: flex;
+  align-items: flex-end;
+  gap: 1px;
+  height: 36px;
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 6px 0 4px;
+}
+
+#sparkline span {
+  flex: 0 0 3px;
+  background: #3cb371;
+}
+
+#sparkline.all-window {
+  overflow-x: hidden;
+}
+
+#sparkline.all-window span {
+  flex: 1 1 0;
+  min-width: 1px;
+  max-width: 3px;
+}
+
+td.time,
+td.path {
+  font-family: ui-monospace, "Cascadia Mono", "Segoe UI Mono", monospace;
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 400;
+}
+
+td.time {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+}
+
+tr.day-0 td.time { background: #1a4d32; color: #c8f7dc; }
+tr.day-1 td.time { background: #1e3a5f; color: #b8d4ff; }
+tr.day-2 td.time { background: #4a2d5c; color: #e8c8ff; }
+tr.day-3 td.time { background: #5c3d1a; color: #ffe0b0; }
+
+td.path a,
+td.tag a {
+  color: lightblue;
+  text-decoration: underline;
+}
+
+td.path a:hover,
+td.tag a:hover {
+  color: #fff;
+}
+
+.kind-img { color: #6eb5ff; }
+.kind-vid { color: #8fd259; }
+.kind-alt { color: #ff9c1f; }
+.kind-other { color: #aaa; }
+
+#error { color: #ff6b6b; }

@@ -1,0 +1,9 @@
+{
+  "userAgent": "feederbox-tags/python",
+  "excludePrefixes": ["r:", "c:", ".", "stashdb", "Figure", "["],
+  "extensions": {
+    "image": ["webp", "svg"],
+    "video": ["webm"]
+  },
+  "folders": ["original", "optimized", "alt", "lowres", "sources"]
+}

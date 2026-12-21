@@ -13,8 +13,8 @@ Index URL: `https://feederbox826.github.io/plugins/main/index.yml`
 
 ## links
 [checklist](https://tags.feederbox.cc/inventory/) |
-[gallery browser](https://tags.feederbox.cc/media/original?layout=grid) |
-[file browser](https://tags.feederbox.cc/media/original) |
+[gallery browser](https://tags.feederbox.cc/media/original) |
+[file browser](https://tags.feederbox.cc/media/original?layout=list) |
 [export json](https://tags.feederbox.cc/tags-export.json)
 
 for more ways to access it, see [Access.md](./Access.md)  
